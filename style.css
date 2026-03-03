@@ -1,0 +1,47 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f172a;
+  display: flex;
+  justify-content: center;
+  padding: 60px;
+  color: white;
+}
+
+.container {
+  width: 420px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #38bdf8;
+  margin-bottom: 15px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border: 1px solid #38bdf8;
+  box-shadow: 0 0 20px #38bdf8;
+}
+
+.time {
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+.course {
+  font-weight: 600;
+  margin: 8px 0;
+}
